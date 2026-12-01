@@ -132,7 +132,7 @@ Design notes, specs and plans are in [docs/](docs/README.md).
   included so this project runs; you may use them to run and develop this project, not reuse them elsewhere or
   redistribute them separately; not covered by the MIT licence.
 - **Stand-in character**: Vivi, pixiv Inc. (VRoid Project), CC0 ([record](web/public/standin/CREDITS.md)).
-- **Voice**: VOICEVOX:冥鳴ひまり. **Music**: Lao Ban (CC0) and VibeDepot (CC BY-ND 4.0) via Free Music Archive, and SoapXI
-  (CC BY-NC-SA 4.0, shared by the artist), credited on the page. **Live site's character**: Marycia ©BeroarN.
+- **Voice**: VOICEVOX:冥鳴ひまり. **Music**: Lao Ban (CC0) and VibeDepot (CC BY-ND 4.0) via Free Music Archive, SoapXI
+  (CC BY-NC-SA 4.0), Bamboo Fox and NoRush (used with permission), shared by the artists, credited on the page. **Live site's character**: Marycia ©BeroarN.
 
 Full details: [CREDITS.md](CREDITS.md).

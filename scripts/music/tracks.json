@@ -47,10 +47,18 @@
     {
       "artist": "Bamboo Fox",
       "folder": "bamboo-fox",
-      "include": false,
+      "include": true,
       "license": {"name": "Used with permission", "url": "https://www.reddit.com/r/LofiHipHop/comments/1xuqzrr/comment/19smptnyi524k/"},
       "source_url": "https://youtu.be/iZOFH_Dd1lI",
-      "notes": "Album 'Cloud Journeys', 11 tracks. Excluded until the artist confirms: the artist offered the music in the linked Reddit comment and asked for credit by YouTube or Spotify link, but has not yet said in plain words that the site may play it. Audio was taken from the YouTube upload on 2026-11-16 and split at its chapters; replace it with files from the artist."
+      "notes": "Album 'Cloud Journeys', 11 tracks. The artist answered the request thread with this album and asked for credit by YouTube or Spotify link (https://open.spotify.com/album/5tFy1QcgWHXaMRpS2SYZgO): see the linked Reddit comment. Audio was taken from the YouTube upload on 2026-11-16 and split at its chapters; replace it with files from the artist if they send them."
+    },
+    {
+      "artist": "NoRush",
+      "folder": "norush",
+      "include": true,
+      "license": {"name": "Used with permission", "url": "https://www.reddit.com/r/LofiHipHop/comments/1xuqzrr/comment/19sl375egk2ys/"},
+      "source_url": "https://youtu.be/peFqHV3kF04",
+      "notes": "A 30-minute mix of the artist's own beats (the video says 'handcrafted lo-fi beats (FL Studio)'; its Overwatch theme is in the video's picture and title, which are not used here). The artist answered the request thread with this video: see the linked Reddit comment. Audio was taken from the YouTube upload on 2026-12-01 and cut into five parts at its quietest moments (0:00, 6:33, 13:04, 19:29, 29:08) so each file stays under the host's 25 MB limit; the long silence at the end is left off. Replace it with files from the artist if they send them."
     }
   ]
 }
